@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "febd40fb3888fc1b49664947",
+  "owner": "wtpbihbpe",
+  "repo": "page-d81dfafb0c32f98a8370e38b",
+  "title": "ntpizza回国加速(ntpizza)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d81dfafb0c32f98a8370e38b",
+      "a": "ntpizza回国加速(ntpizza)",
+      "b": "2027最新官网",
+      "entity": "ntpizza回国加速(ntpizza)",
+      "brand": "ntpizza回国加速(ntpizza)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "f74186f6e1bef6ff19c14b00af38ce731563bb996f31c1e8fa4ceb1663277166",
+      "content": {
+        "primary_entity": "ntpizza回国加速(ntpizza)",
+        "keyword1": "ntpizza回国加速(ntpizza)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端：手机、电脑和路由器各有适配版本。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐，下载客户端，按文档导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开始配置你的加速线路",
+          "AI_DESCRIPTION": "，面向回国访问场景提供多档套餐，基础版每月 100GB 流量、支持 3 台设备，旗舰版每月 300GB 流量、支持 5 台设备，团队版每月 1000GB 流量、支持 20 台设备。可按需选择普通线路、IPLC 专线或 VIP 高带宽节点，并依据手机、电脑或路由器等设备安装对应客户端，通过订阅配置完成连接。",
+          "AI_FEATURES_INTRO": "从流量额度、在线设备数量和节点类型三个角度选择适合的套餐。",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量，支持 3 台设备，适合单人日常回国访问使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量，支持 5 台设备，提供 IPLC 专线游戏加速优化。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量，支持 20 台设备，可定制企业路由并配专属客户经理。",
+          "AI_FEATURE_TITLE_1": "流量与设备匹配",
+          "AI_FEATURE_TITLE_2": "线路按场景分层",
+          "AI_FEATURE_TITLE_3": "多设备团队方案",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到订阅导入的配置过程。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "ntpizza回国加速为需要回国访问的用户提供多档订阅套餐，覆盖基础到团队场景，支持在常用设备上安装客户端并导入订阅使用。",
+          "AI_HERO_SUBTITLE": "多档套餐，适配常用设备",
+          "AI_HIGHLIGHT_1": "基础版月付 ¥15，年付 ¥150",
+          "AI_HIGHLIGHT_2": "旗舰版月付 ¥35，年付 ¥350",
+          "AI_HIGHLIGHT_3": "团队版月付 ¥85，年付 ¥850",
+          "AI_PLANS_INTRO": "对比基础版、旗舰版与团队版的流量、设备数量和节点权益，按使用规模选择合适方案。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量需求、同时在线设备数量和线路类型选择基础版、旗舰版或团队版。",
+          "AI_STEP_TEXT_2": "查看所选套餐对设备系统和路由器的适配说明，确认客户端版本与配置要求。",
+          "AI_STEP_TEXT_3": "依照对应客户端文档导入订阅配置，保存后开启连接即可使用所选线路。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看设备适配",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "ntpizza回国加速套餐选择",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB流量、支持3台设备同时在线，适合个人日常跨区访问；旗舰版每月300GB、支持5台设备，并带有IPLC专线游戏加速优化，更适合游戏和高流量使用。",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备，旗舰版支持5台，团队版支持20台。可以在路由器上设置，也可以每台设备单独配置订阅，具体方式可参考所用客户端的订阅导入说明。",
+          "AI_FAQ_ANSWER_3": "支持按月付费，也可以按年付享受更低价格。基础版按年付仅需¥150/年，旗舰版按年付仅需¥350/年，团队版按年付仅需¥850/年，长期使用年付更划算。",
+          "AI_FAQ_ANSWER_4": "基础版适配普通线路节点池，旗舰版提供全节点原生流媒体解锁与IPLC专线游戏加速优化，团队版在此基础上提供VIP专属高带宽节点，可按常用场景选择。",
+          "AI_FAQ_ANSWER_5": "先确认常用设备数量与每月流量需求，再按对应档位配置订阅。跨区游戏或观看流媒体可选旗舰版，多人共享或企业路由需求可选团队版。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版有什么区别？",
+          "AI_FAQ_QUESTION_2": "最多支持几台设备同时使用？",
+          "AI_FAQ_QUESTION_3": "可以按月付费还是必须按年付？",
+          "AI_FAQ_QUESTION_4": "流媒体和游戏加速分别适合哪档套餐？",
+          "AI_FAQ_QUESTION_5": "如何根据设备数量选择套餐？",
+          "AI_FAQ_TITLE": "套餐选择常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--9kqy4sc0neo4aemr.com",
+    "host": "xn--9kqy4sc0neo4aemr.com"
+  },
+  "file_hashes": {
+    "index.html": "6cc3a1aa019a18db25b4d59b558aa32f57c5c451d19d4d888141d122ec959a15",
+    "sitemap.xml": "8d0812ec2320b426949329f2b08a8fbbe485305300eb22c89b7d7d5a9f9a4358",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "08dad65d4dd5f51f2c02f3c5254e5377e2a47bdac4724f294bc3a1875552154e",
+    "robots.txt": "d1d303b995d6046c39ba228d94a2707ae1994573d98bc8a0aadb38fdcec8b435",
+    "972d2b3eee87d6a6e9451425478d22ee.txt": "08e52b9f132cd97274eae650b6adf06f9a3eb29acbef234140a03a73b30bfdd4"
+  },
+  "revision": "98a45fe80c3aee013192a12d2af022630d3a96aa4177957fbdcb8798caf265ce"
+}
